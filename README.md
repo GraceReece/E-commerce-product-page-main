@@ -51,5 +51,5 @@ Frontend Mentor challenges help developers improve skills by building real proje
 ## 👩🏾‍💻 Author
 
 **Grace Mueni**  
-[LinkedIn](https://www.linkedin.com/in/grace-mueni-797868390/) • 
+[LinkedIn](https://www.linkedin.com/in/grace-mueni/) • 
 [GitHub](https://github.com/GraceReece)
